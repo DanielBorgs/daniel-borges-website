@@ -20,13 +20,14 @@ h1 { font: 400 92px/1 IS, serif; margin: 0; letter-spacing: -0.01em; }
 .role { font-size: 32px; font-weight: 600; margin-top: 26px; }
 .role span { color: #2d5a8c; font-weight: 500; }
 .meta { font-size: 24px; color: #5d6068; margin-top: 30px; line-height: 1.5; }
+.meta b { color: #1a1b1e; font-weight: 600; }
 .url { font-size: 22px; color: #2d5a8c; font-weight: 600; margin-top: 34px; }
 img { width: 420px; height: 630px; object-fit: cover; object-position: 50% 20%; }
 </style></head><body><div class="wrap">
 <div class="text">
   <h1>${profile.name}</h1>
   <div class="role">${profile.role} <span>· LLMs &amp; ML</span></div>
-  <div class="meta">M.Sc. Human-Centered AI @ DTU · Copenhagen<br>Part-time now · Summer 2027 internship</div>
+  <div class="meta"><b>Incoming SDE Intern @ AWS</b> · Summer 2027<br>M.Sc. Human-Centered AI @ DTU · Part-time now</div>
   <div class="url">${profile.website.replace(/^https?:\/\//, '')}</div>
 </div>
 <img src="${file('public/images/stage-2-960.webp')}">

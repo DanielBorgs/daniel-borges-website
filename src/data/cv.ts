@@ -36,9 +36,11 @@ export const profile = {
   shortName: 'Daniel Borges',
   role: 'Software Engineer',
   focus: 'LLM applications & machine learning',
+  /** Highlighted line in the homepage hero, linking to the experience entry with this id */
+  headline: { text: 'Incoming SDE Intern at Amazon Web Services', when: 'Summer 2027', id: 'aws' },
   /** One sentence for the top of the homepage */
   pitch:
-    'M.Sc. student in Human-Centered AI at DTU. I build AI systems that run in the real world — from a document-extraction backend used by hospitals in Portugal to the vision-based navigation of an underwater mine-disposal drone.',
+    'Incoming Software Development Engineer intern at AWS and M.Sc. student in Human-Centered AI at DTU. I build AI systems that run in the real world — from a document-extraction backend used by hospitals in Portugal to the vision-based navigation of an underwater mine-disposal drone.',
   location: 'Ballerup, Denmark',
   email: 'danimborg@gmail.com',
   website: 'https://danielmborges.com',
@@ -48,7 +50,7 @@ export const profile = {
   cvFile: 'daniel-borges-cv.pdf',
   /** First-person introduction for the About page */
   about: [
-    'I’m an M.Sc. student in Human-Centered AI at DTU, after a B.Sc. in Computer Science and Engineering at IST Lisbon (18/20, ECTS A).',
+    'I’m an M.Sc. student in Human-Centered AI at DTU, after a B.Sc. in Computer Science and Engineering at IST Lisbon (18/20, ECTS A). In summer 2027 I’ll join Amazon Web Services in Berlin as a Software Development Engineer intern.',
     'I like building AI systems that real people depend on. At Quidgest, a teammate and I built the backend of an LLM-based document-extraction system that is now in production at hospitals of one of Portugal’s largest healthcare groups — including a provider-agnostic layer that can run local Ollama models so sensitive patient data never leaves the premises.',
     'Most recently, I built the vision-based navigation for Nordhal Defence, a Danish defence startup: a YOLO26 segmentation model trained on simulator footage from a seabed generator I wrote, which lets its U-1A Legion underwater drone avoid obstacles and close in on sea mines. It is being deployed on the company’s drones.',
     'On the ML side, I also fine-tuned BERTimbau for Portuguese fake-news detection (2nd place in the NTT Data ML Challenge, published paper), trained a YOLOv8 segmentation model on satellite imagery that won JunctionX Lisbon 2025, and contribute to the open-source annotation tool CVAT.',
@@ -63,21 +65,25 @@ export const openTo: { title: string; detail: string; short: string }[] = [
     short: 'Part-time now · up to 20 h/week',
     detail: 'Available now, up to 20 hours/week alongside my M.Sc. — Copenhagen area or remote.',
   },
-  {
-    title: 'Summer 2027 internship',
-    short: 'Summer 2027 internship · any location',
-    detail: 'Full-time over the summer of 2027, open to any location.',
-  },
 ];
 
 export const highlights: { value: string; label: string }[] = [
+  { value: 'AWS', label: 'Incoming SDE intern, 2027' },
   { value: '1st', label: 'JunctionX Lisbon 2025' },
   { value: '2nd', label: 'NTT Data ML Challenge' },
-  { value: '0.948', label: 'macro-F1, published paper' },
   { value: '18/20', label: 'B.Sc. final grade (ECTS A)' },
 ];
 
 export const experience: Entry[] = [
+  {
+    id: 'aws',
+    title: 'Software Development Engineer Intern',
+    badge: 'Incoming',
+    org: 'Amazon Web Services (AWS)',
+    location: 'Berlin, Germany',
+    period: 'Jul 2027 – Sep 2027',
+    bullets: ['Incoming SDE intern; team to be assigned.'],
+  },
   {
     id: 'quidgest',
     title: 'Software Engineering Summer Intern',

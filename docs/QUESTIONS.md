@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | Visa note | Remove "EU citizen (no visa needed)" | Removed from the site and both CVs |
 | CV & phone | Public CV without phone; phone CV kept locally, not linked | `npm run cv` compiles `cv/cv.tex` → `public/…cv.pdf` + gitignored `private/…-with-phone.pdf` |
-| CV | Keep the LaTeX CV exactly as it was, except the header | Header only: Ballerup, no visa note, website link, Summer 2027 internship; two builds (with/without phone) |
+| CV | Keep the LaTeX CV exactly as it was, except the header | Header only: Ballerup, no visa note, website link, availability; two builds (with/without phone) |
 | Website experience | Show JunctionX organizer + TA in Experience (website only) | Compact entries on the homepage, full details on About |
 | Location | Ballerup | Site, CV, structured data |
 | Audience | Recruiters | Short hero with availability + CTA, key numbers, experience first, "Selected work" cards |
@@ -14,7 +14,7 @@
 | Hero | Less text, AI-related animation, use the 3 stage photos | Vision-model "detection" animation over the photos |
 | Domain | `danielmborges.com` | Default site URL; DNS steps in HOSTING.md |
 | Repo | Public, GitHub Pages | Phone number kept out of the repo (`.env`, `private/`) |
-| Availability | Part-time: up to 20 h/week, Copenhagen area or remote. Summer 2027: open to any location | Hero chips, contact cards, CV header |
+| Availability | Part-time: up to 20 h/week, Copenhagen area or remote. (Summer 2027 internship removed in Dec 2026: AWS offer accepted) | Hero chips, contact cards, CV header |
 
 ## Still open
 
